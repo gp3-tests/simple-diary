@@ -1,0 +1,14 @@
+/* Simple Diary - Application Styling */
+
+.t-Header-branding {
+    background-color: #116b70;
+}
+
+.t-HeroRegion-title {
+    color: #116b70;
+}
+
+.t-TreeNav .a-TreeView-node.is-current
+.a-TreeView-content {
+    box-shadow: inset 3px 0 0 #2cb5b6;
+}
