@@ -1,0 +1,55 @@
+{
+  "PatchType": "feature",
+  "Name": "SD-2.03.DIARY",
+  "Description": "New column on a view",
+  "Notes": null,
+  "RepoCode": "simple-diary",
+  "ProductCode": "SD",
+  "PatchCreateDateTime": "0001-01-01T00:00:00",
+  "PatchCreatedBy": null,
+  "Branch": "SD-2",
+  "TagBase": "03",
+  "TagA": "SD-2.03A",
+  "TagB": "SD-2.03B",
+  "Schema": "DIARY",
+  "Suffix": null,
+  "FileCount": 1,
+  "AppCount": 1,
+  "PreReqCount": 1,
+  "TargetFilesDict": {
+    "Views\\client_v.vw": {
+      "Item": {
+        "Extra": false,
+        "Path": "database\\DIARY\\views\\client_v.vw",
+        "IsDeployable": true,
+        "IsSQLScript": true
+      },
+      "IsChecked": false
+    }
+  },
+  "Apps": [
+    {
+      "AppNo": "100",
+      "SHA1": null
+    }
+  ],
+  "LastPatchPreReqs": [
+    "SD-2.02.DIARY"
+  ],
+  "BestOrderPreReqs": [],
+  "AppPreReqs": [
+    "SD-2.02.DIARY"
+  ],
+  "PromoLevels": [
+    "PRD",
+    "UAT",
+    "HVM",
+    "TST",
+    "DEV",
+    "FVM"
+  ],
+  "ReRunnable": true,
+  "Trackable": true,
+  "SysDBA": false,
+  "AltSchemas": true
+}
